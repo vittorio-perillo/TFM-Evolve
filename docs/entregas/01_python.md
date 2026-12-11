@@ -68,16 +68,7 @@ La diferencia de **614 celdas nulas** corresponde a las siete columnas retiradas
 
 1. Obtener la copia autorizada del CSV original y situarla en `data/raw/shorts_y_d7.csv`. Su SHA-256 es `6a3442f7072a291b0ddee96e5bbeea7d8803c8d546f7dd9416ba66cf03655c81`. Queda pendiente acordar cómo facilitar esa copia al profesorado.
 2. Ejecutar el notebook en Jupyter desde la raíz del proyecto o desde `notebooks/`. El notebook requiere NumPy, pandas y Matplotlib en un kernel de Python. La ejecución se verificó con Python 3.15.0, pandas 3.0.6 y Matplotlib 3.11.2. [Notebook aprobado](../../notebooks/01_limpieza_shorts.ipynb)
-3. El notebook serializa y valida `silver_csv` en memoria. Para generar una copia local en `data/silver/shorts_y_d7_silver.csv`, guardar ese contenido desde la misma sesión con el siguiente paso. Para comprobar un archivo ya generado, repetir la relectura de la celda final usando la ruta del CSV, incluida la conversión de fechas.
-
-```python
-from pathlib import Path
-
-silver_path = Path(raw_path).resolve().parent.parent / 'silver' / 'shorts_y_d7_silver.csv'
-silver_path.parent.mkdir(exist_ok=True)
-with silver_path.open('xb') as silver_file:
-    silver_file.write(silver_csv.encode('utf-8'))
-```
+3. La última celda del notebook guarda Silver en `data/silver/shorts_y_d7_silver.csv`, lo relee con la misma conversión de fechas y comprueba que coincide con Silver en memoria. El archivo se sobrescribe en cada ejecución completa, sin pasos manuales.
 
 Quedan pendientes la guía `data/README.md`, la declaración de dependencias en `requirements.txt` y los enlaces a la Actividad 1 desde el [README principal](../../README.md). EVOLVE solicita entregar en Classroom el enlace al repositorio completo. La vía de revisión de los datos debe quedar acordada antes de la entrega si las restricciones impiden compartirlos directamente.
 
