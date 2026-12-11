@@ -44,7 +44,12 @@ dist/
 
 # Datos privados o sin permiso de distribucion
 data/private/
-data/raw/
+/data/raw/**
+!/data/raw/RecipePredict_Audiovisual_v2_acumulado.csv
+!/data/raw/recipepredict_enlaces_pendientes_consolidado.numbers
+!/data/raw/rendimiento_diario.csv
+!/data/raw/retencion_d7.csv
+!/data/raw/shorts_y_d7.csv
 data/silver/
 data/evidencias/
 
