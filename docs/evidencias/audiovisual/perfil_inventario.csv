@@ -1,0 +1,6 @@
+variable,tipo_antes,tipo_silver,nulos_antes,nulos_silver
+video_id,object,string,0,0
+video_url,object,string,0,0
+channel_id,object,string,0,0
+channel_name,object,string,0,0
+estado_analisis,object,string,0,0
