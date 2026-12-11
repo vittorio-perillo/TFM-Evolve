@@ -1,6 +1,6 @@
 # RecipePredict AI · Actividad 1 · Análisis audiovisual
 
-[Notebook ejecutado](../../notebooks/01_recipepredict_actividad1.ipynb) · [Fuentes y reproducción](../datos_audiovisual.md) · [Resultados de validación](../evidencias/audiovisual/resumen.json)
+[Notebook ejecutado](../../notebooks/01_limpieza_audiovisual.ipynb) · [Fuentes y reproducción](../datos_audiovisual.md) · [Resultados de validación](../evidencias/audiovisual/resumen.json)
 
 ## Pregunta y alcance
 

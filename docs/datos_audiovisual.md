@@ -1,6 +1,6 @@
 # Datos y reproducción de la parte audiovisual
 
-[Entrega audiovisual](entregas/01_python_audiovisual.md) · [Notebook](../notebooks/01_recipepredict_actividad1.ipynb) · [Dependencias](../requirements.txt)
+[Entrega audiovisual](entregas/01_python_audiovisual.md) · [Notebook](../notebooks/01_limpieza_audiovisual.ipynb) · [Dependencias](../requirements.txt)
 
 ## Fuentes y acceso
 
