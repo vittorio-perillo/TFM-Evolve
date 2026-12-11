@@ -62,6 +62,23 @@ Ambas fuentes enlazan con la de shorts por `video_id`, proceden de los mismos do
 
 Los originales de esta parte se conservan en el paquete privado `RecipePredict_datos_locales.zip`, accesible a través del equipo. Las evidencias agregadas de `docs/evidencias/audiovisual/` anonimizan los canales como *Canal 1* y *Canal 2*. En cambio, `inventario.csv` y `cobertura_por_video.csv` conservan el nombre de cada canal: el segundo se genera en `data/evidencias/audiovisual/` para uso interno.
 
+### 3.4 Frecuencia, disponibilidad y uso en el producto
+
+Todas las fuentes de la muestra son cortes puntuales: no se actualizan solas. La tabla indica, para cada una, cuándo se genera el dato, cuándo puede obtenerse y para qué sirve en un producto que estima el rendimiento **antes de publicar**.
+
+| Fuente | Cuándo se genera el dato | Corte disponible | Cuándo puede obtenerse | Uso en el producto |
+|---|---|---|---|---|
+| Metadatos del vídeo (YouTube Data API) | Al publicar; título y descripción pueden editarse después | 24 y 25/11/2026 | En el momento: `videos.list` devuelve los valores actuales | **Predictor.** El creador los conoce antes de publicar |
+| Métricas D7 (`view_count_d7`, `engaged_views_d7`) | Durante los días 0 a 6 tras la publicación | 24 y 25/11/2026 | Al cerrar la ventana D7 más el retraso de procesamiento de YouTube Analytics, que Google sitúa en 48 a 72 horas: hacia el día 9 o 10 tras la publicación | **Variable objetivo** para entrenar y evaluar. Nunca puede ser dato de entrada, porque se conoce después de publicar |
+| Rendimiento diario | Un registro por vídeo y día | Consultas cerradas el 23 y 24/11/2026 | Con el mismo retraso de 48 a 72 horas | Comprobar los totales D7 y estudiar cuándo se concentra el rendimiento |
+| Retención D7 | Durante la ventana D7 | Ventanas consultadas hasta el 22/11/2026 | Al cerrar la ventana D7 más el mismo retraso; no se obtiene en vídeos con muy pocas visualizaciones | Análisis del abandono; uso limitado como predictor, porque se conoce después de publicar |
+| Análisis audiovisual | Al analizar el archivo del vídeo | Análisis del 30/11/2026 | Antes de publicar, si el creador aporta el vídeo; el tiempo de proceso no está documentado | **Predictor.** Coincide con el uso previsto del producto |
+| Inventario | Lo mantiene el equipo a mano | Versión consolidada actual | Inmediato | Control de la cobertura de las demás fuentes |
+
+Los datos de la muestra son coherentes con ese retraso. El rendimiento diario termina dos días antes de la fecha de cierre de cada consulta (el 21/11 en una consulta cerrada el 23/11, y el 22/11 en otra cerrada el 24/11). `ALtNIEko9MY`, cuya ventana D7 terminó el 22/11, no tenía todavía total D7 en la extracción del 24/11. [Latencia de los datos de YouTube Analytics](https://developers.google.com/youtube/analytics/data_model)
+
+**Consecuencias para el producto.** Los predictores (metadatos y características audiovisuales) están disponibles antes de publicar, que es lo que necesita la estimación. La variable objetivo solo existe unos nueve o diez días después de publicar, de modo que un vídeo solo puede incorporarse al entrenamiento pasado ese plazo. Como la muestra es un corte puntual, mantener el producto actualizado exige repetir la extracción periódicamente; esa frecuencia queda por definir.
+
 ### Alcance de uso y acceso
 
 - **Análisis y transformación.** Se ha comprobado el acceso a las copias locales y se ha ejecutado la limpieza. Queda por acreditar el alcance de la autorización para acceder, conservar, analizar y transformar los metadatos, las métricas y las anotaciones. Las condiciones de la API prevén restricciones de almacenamiento, acceso a datos autorizados y uso de datos derivados. Su aplicación a esta muestra depende de confirmar cómo se obtuvo y quién es su titular. [Condiciones de las API](https://developers.google.com/youtube/terms/api-services-terms-of-service) · [Políticas para desarrolladores de YouTube](https://developers.google.com/youtube/terms/developer-policies)
