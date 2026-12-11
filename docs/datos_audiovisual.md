@@ -1,6 +1,6 @@
 # Datos y reproducción de la parte audiovisual
 
-[Entrega audiovisual](entregas/01_python_audiovisual.md) · [Notebook](../notebooks/01_recipepredict_actividad1.ipynb) · [Dependencias](../requirements-audiovisual.txt)
+[Entrega audiovisual](entregas/01_python_audiovisual.md) · [Notebook](../notebooks/01_recipepredict_actividad1.ipynb) · [Dependencias](../requirements.txt)
 
 ## Fuentes y acceso
 
@@ -20,10 +20,10 @@ Ambas fuentes son cortes puntuales. Los archivos disponibles no acreditan el per
 
    ```powershell
    py -3.12 -m venv .venv-actividad1
-   .\.venv-actividad1\Scripts\python.exe -m pip install -r requirements-audiovisual.txt
+   .\.venv-actividad1\Scripts\python.exe -m pip install -r requirements.txt
    ```
 
-   Si Python 3.12 proviene de Astral, localizarlo con `py -0p` y crear el entorno con `& 'RUTA_COMPLETA_AL_PYTHON_3.12.exe' -m venv .venv-actividad1`. En Linux y macOS, ejecutar `python3.12 -m venv .venv-actividad1` y `.venv-actividad1/bin/python -m pip install -r requirements-audiovisual.txt`.
+   Si Python 3.12 proviene de Astral, localizarlo con `py -0p` y crear el entorno con `& 'RUTA_COMPLETA_AL_PYTHON_3.12.exe' -m venv .venv-actividad1`. En Linux y macOS, ejecutar `python3.12 -m venv .venv-actividad1` y `.venv-actividad1/bin/python -m pip install -r requirements.txt`.
 3. Abrir el notebook con el kernel del entorno, reiniciarlo y ejecutar todas las celdas en orden.
 4. Comprobar que se obtienen las dimensiones de la tabla de resultados y que el resumen muestra 71 coincidencias, 31 casos ausentes en el audiovisual y 0 ausentes en el inventario.
 
