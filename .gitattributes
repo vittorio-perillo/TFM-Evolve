@@ -1,0 +1,13 @@
+# Salidas de los notebooks: siempre con saltos de línea LF, como las escriben,
+# para que la copia de trabajo coincida con lo regenerado en cualquier sistema.
+*.csv   text eol=lf
+*.json  text eol=lf
+*.ipynb text eol=lf
+
+# Binarios
+*.png     binary
+*.numbers binary
+
+# Datos originales: se conservan byte a byte, sin conversión de saltos de línea,
+# porque los notebooks comprueban sus huellas SHA-256.
+data/raw/** -text
