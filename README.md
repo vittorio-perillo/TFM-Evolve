@@ -4,7 +4,14 @@
 
 **Centro:** Evolve  
 **Curso académico:** 2026–2027  
-**Estado:** Exploración de ideas
+**Estado:** Actividad 1 — Fuentes de datos, EDA y limpieza con Python (proyecto elegido: RecipePredict AI)
+
+### Índice de entregas
+
+| Actividad | Documento | Código y datos |
+|---|---|---|
+| 0 — Equipos e ideas de producto | [00_ideas.md](docs/entregas/00_ideas.md) | — |
+| 1 — Fuentes de datos, EDA y limpieza con Python | [01_python.md](docs/entregas/01_python.md) | [Notebooks](notebooks/) · [Guía de datos y ejecución](data/README.md) · [Dependencias](requirements.txt) · [Evidencias](docs/evidencias/audiovisual/) |
 
 ### Equipo de desarrollo
 
@@ -58,9 +65,9 @@ Entre las tecnologías que podrían utilizarse se encuentran:
 
 ### Estado del proyecto
 
-**Fase actual: Exploración y evaluación de ideas.**
+**Fase actual: Actividad 1 — Fuentes de datos, EDA y limpieza con Python.**
 
-Las tres propuestas están documentadas y pendientes de valoración. Todavía no se ha seleccionado el proyecto definitivo ni se ha iniciado su implementación.
+El proyecto elegido es **RecipePredict AI**, centrado en los primeros siete días de los Shorts de YouTube. La Actividad 1 prepara una capa Silver por fuente (shorts y métricas D7, rendimiento diario y retención, y análisis audiovisual) para continuar en SQL. El detalle está en la [entrega de la Actividad 1](docs/entregas/01_python.md).
 ---
 
 **Evolve · Máster de Data Science e IA · 2026–2027**
