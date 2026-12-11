@@ -58,7 +58,7 @@ Ambas fuentes enlazan con la de shorts por `video_id`, proceden de los mismos do
 | **Exportación audiovisual** (`RecipePredict_Audiovisual_v2_acumulado.csv`) | Exportación facilitada por el equipo en CSV UTF-8. La trazabilidad registra el análisis sobre copias de YouTube el 30/11/2026 y una captura de API el 24/11/2026. | Una fila por vídeo: 71 vídeos y 30 campos. Corte puntual. | Documentar el procedimiento de análisis, el uso de copias comprimidas y el permiso para redistribuir transcripciones. |
 | **Inventario de vídeos** (`recipepredict_enlaces_pendientes_consolidado.numbers`) | Hoja consolidada facilitada por el equipo, leída directamente con Python. | Una fila por vídeo: 102 vídeos de los dos canales, con enlace y estado de análisis. Corte puntual. | Explicar los dos vídeos del inventario que no forman parte de la muestra de 100 Shorts. |
 
-Los originales de esta parte se conservan en el paquete privado `RecipePredict_datos_locales.zip`, accesible a través del equipo. Las salidas anonimizan los canales como *Canal 1* y *Canal 2*.
+Los originales de esta parte se conservan en el paquete privado `RecipePredict_datos_locales.zip`, accesible a través del equipo. Las evidencias agregadas de `docs/evidencias/audiovisual/` anonimizan los canales como *Canal 1* y *Canal 2*. En cambio, `inventario.csv` y `cobertura_por_video.csv` conservan el nombre de cada canal: el segundo se genera en `data/evidencias/audiovisual/` para uso interno.
 
 ### Alcance de uso y acceso
 
