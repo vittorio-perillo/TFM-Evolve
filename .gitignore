@@ -45,6 +45,8 @@ dist/
 # Datos privados o sin permiso de distribucion
 data/private/
 data/raw/
+data/silver/
+data/evidencias/
 
 # Bases de datos locales
 *.sqlite

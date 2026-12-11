@@ -4,7 +4,7 @@
 
 **Centro:** Evolve  
 **Curso académico:** 2026–2027  
-**Estado:** Exploración de ideas
+**Estado:** Actividad 1 · Preparación de datos de RecipePredict AI
 
 ### Equipo de desarrollo
 
@@ -43,6 +43,11 @@ Las fichas completas de las tres propuestas, incluyendo problema, usuarios, prop
 
 **[Entrega 00 — Equipos e ideas de producto](docs/entregas/00_ideas.md)**
 
+**[Entrega 01 — RecipePredict AI · Fuentes, EDA y limpieza con Python](docs/entregas/01_python.md)**
+
+- Análisis de [audiovisual e inventario](notebooks/01_recipepredict_actividad1.ipynb), [rendimiento diario y retención D7](notebooks/01_limpieza_diario_retencion.ipynb) y [Shorts](notebooks/01_limpieza_shorts.ipynb).
+- [Acceso a los datos e instrucciones de reproducción](data/README.md) y [dependencias de Python](requirements.txt).
+
 ### Tecnologías candidatas
 
 Las herramientas se seleccionarán después de elegir la propuesta definitiva, según las necesidades del producto.
@@ -58,9 +63,7 @@ Entre las tecnologías que podrían utilizarse se encuentran:
 
 ### Estado del proyecto
 
-**Fase actual: Exploración y evaluación de ideas.**
-
-Las tres propuestas están documentadas y pendientes de valoración. Todavía no se ha seleccionado el proyecto definitivo ni se ha iniciado su implementación.
+La Actividad 1 evalúa RecipePredict AI como propuesta candidata y prepara las primeras tablas Silver para SQL.
 ---
 
 **Evolve · Máster de Data Science e IA · 2026–2027**
