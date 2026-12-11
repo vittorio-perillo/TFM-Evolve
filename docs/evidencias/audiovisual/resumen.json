@@ -1,0 +1,32 @@
+{
+  "entradas_sha256": {
+    "RecipePredict_Audiovisual_v2_acumulado.csv": "7a1c8b7abd20a820f6950a84e17085be56041b492d9f3201df4fbf720210da26",
+    "recipepredict_enlaces_pendientes_consolidado.numbers": "834a5a8c895176ad33c6555d99f75e99320fc4809dc12676deeb31e95433918b"
+  },
+  "dimensiones": {
+    "audiovisual": {
+      "antes": [
+        71,
+        30
+      ],
+      "silver": [
+        71,
+        30
+      ]
+    },
+    "inventario": {
+      "antes": [
+        102,
+        5
+      ],
+      "silver": [
+        102,
+        5
+      ]
+    }
+  },
+  "coincidencias": 71,
+  "inventario_sin_fila_audiovisual": 31,
+  "audiovisual_sin_inventario": 0,
+  "nota": "Las dimensiones muestran filas (sin cabecera) y columnas."
+}

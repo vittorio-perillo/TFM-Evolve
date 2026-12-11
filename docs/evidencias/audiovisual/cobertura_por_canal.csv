@@ -1,0 +1,4 @@
+canal,estado_analisis,presente_en_csv_audiovisual,videos
+Canal 1,analizado,False,31
+Canal 1,analizado,True,49
+Canal 2,analizado,True,22
