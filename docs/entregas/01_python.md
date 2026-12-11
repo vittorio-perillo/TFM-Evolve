@@ -14,6 +14,8 @@
 
 RecipePredict AI busca ayudar a creadores de contenido gastronómico a decidir qué características de un vídeo revisar antes de publicarlo. La propuesta relaciona características del contenido con su rendimiento histórico. La Actividad 1 se centra en los primeros siete días de los Shorts de YouTube, que es el alcance de la muestra disponible. El resultado de esta fase es una capa Silver por fuente para continuar en SQL. [Propuesta de la Actividad 0](00_ideas.md)
 
+Respecto a la propuesta, el alcance se ha concretado en Shorts de YouTube en lugar de TikTok, YouTube e Instagram, en dos canales en lugar del historial de un solo creador y en la ventana D7 como medida del rendimiento. Estos cambios y su motivo están en el [registro de decisiones](../decisiones.md).
+
 ## 2. Datos necesarios y función de las variables
 
 La muestra contiene **100 vídeos de dos canales**. `video_id` es la clave común de todas las fuentes y `channel_id` aporta el contexto del canal. La ventana D7 abarca siete fechas de calendario, incluidos `start_d7` y `end_d7`.

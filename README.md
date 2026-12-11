@@ -13,6 +13,8 @@
 | 0 — Equipos e ideas de producto | [00_ideas.md](docs/entregas/00_ideas.md) | — |
 | 1 — Fuentes de datos, EDA y limpieza con Python | [01_python.md](docs/entregas/01_python.md) | [Notebooks](notebooks/) · [Guía de datos y ejecución](data/README.md) · [Dependencias](requirements.txt) · [Evidencias](docs/evidencias/audiovisual/) |
 
+Los cambios respecto a la propuesta inicial y su motivo se registran en [docs/decisiones.md](docs/decisiones.md).
+
 ### Equipo de desarrollo
 
 | Integrante | Usuario de GitHub |
