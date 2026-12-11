@@ -59,3 +59,4 @@ models/checkpoints/
 # Cobertura de pruebas
 .coverage
 htmlcov/
+/data/silver/shorts_y_d7_silver.csv
