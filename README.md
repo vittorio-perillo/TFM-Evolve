@@ -15,55 +15,21 @@
 | Pablo Roldan Gomez |[@proldang97](https://github.com/proldang97)|
 | David Suarez Martin |[@davidsm0](https://github.com/davidsm0)|
 | Adriana Ruiz González |[@adrianaruizgonzalez-lab](https://github.com/adrianaruizgonzalez-lab)|
-### Descripción del proyecto
 
-Este repositorio contiene la documentación y el futuro desarrollo del proyecto transversal del Máster en Data Science e Inteligencia Artificial de Evolve.
+### RecipePredict AI · Actividad 1
 
-El objetivo es identificar un problema real y desarrollar un producto que aporte valor a sus usuarios mediante el análisis de datos y, cuando resulte necesario, técnicas de inteligencia artificial.
+RecipePredict AI explora cómo ayudar a creadores de contenido gastronómico a estimar el rendimiento de sus vídeos antes de publicarlos. La Actividad 1 analiza la calidad de una muestra de YouTube Shorts y prepara tablas Silver por fuente para la siguiente actividad de SQL. La Actividad 0 recoge esta y las otras propuestas del equipo. [Entrega 00 — Equipos e ideas de producto](docs/entregas/00_ideas.md) · [Entrega 01 — Fuentes, EDA y limpieza con Python](docs/entregas/01_python.md)
 
-Durante la fase inicial se presentan tres propuestas diferentes. Cada una será evaluada considerando su utilidad, disponibilidad de datos, viabilidad y alcance, con el propósito de seleccionar el proyecto definitivo antes del comienzo del módulo de SQL.
+### Reproducción local
 
-### Propuestas de producto
+Prepara el entorno de Python, solicita al equipo las copias autorizadas y colócalas en `data/raw/`. La guía detalla los cinco archivos de entrada y el directorio de trabajo de cada notebook. Los tres notebooks generan sus CSV Silver en `data/silver/`. [Guía de datos y ejecución](data/README.md) · [Dependencias de Python](requirements.txt)
 
-**1. LuzSmart — Optimizador inteligente de consumo eléctrico**
+- [Audiovisual e inventario](notebooks/01_recipepredict_actividad1.ipynb)
+- [Rendimiento diario y retención D7](notebooks/01_limpieza_diario_retencion.ipynb)
+- [Shorts y totales D7](notebooks/01_limpieza_shorts.ipynb)
 
-Plataforma orientada a hogares españoles que permite analizar el consumo eléctrico y los precios horarios para ofrecer recomendaciones personalizadas que ayuden a reducir la factura de la luz.
+Las entradas y los CSV generados se gestionan fuera del repositorio. La vía de revisión de los datos por el profesorado queda por acordar con el equipo.
 
-**2. Tourism Insight — Predicción de saturación turística en España**
-
-Plataforma de análisis de datos turísticos de España que permitirá identificar patrones de concentración y estacionalidad, estimar la afluencia futura cuando los datos lo permitan y comparar destinos o fechas alternativas.
-
-**3. RecipePredict AI — Predicción del rendimiento de vídeos de cocina**
-
-Herramienta para creadores de contenido gastronómico que analiza características de sus publicaciones y su historial de rendimiento con el objetivo de generar estimaciones y recomendaciones personalizadas para futuros vídeos.
-
-### Documentación del proyecto
-
-Las fichas completas de las tres propuestas, incluyendo problema, usuarios, propuesta de valor, fuentes de datos, MVP y viabilidad, se encuentran en:
-
-**[Entrega 00 — Equipos e ideas de producto](docs/entregas/00_ideas.md)**
-
-**[Entrega 01 — RecipePredict AI · Fuentes, EDA y limpieza con Python](docs/entregas/01_python.md)**
-
-- Análisis de [audiovisual e inventario](notebooks/01_recipepredict_actividad1.ipynb), [rendimiento diario y retención D7](notebooks/01_limpieza_diario_retencion.ipynb) y [Shorts](notebooks/01_limpieza_shorts.ipynb).
-- [Acceso a los datos e instrucciones de reproducción](data/README.md) y [dependencias de Python](requirements.txt).
-
-### Tecnologías candidatas
-
-Las herramientas se seleccionarán después de elegir la propuesta definitiva, según las necesidades del producto.
-
-Entre las tecnologías que podrían utilizarse se encuentran:
-
-- **Python:** procesamiento y análisis de datos.
-- **SQL:** almacenamiento y consultas.
-- **Pandas y NumPy:** transformación y análisis de información.
-- **Scikit-learn y XGBoost:** desarrollo de modelos predictivos.
-- **Matplotlib, Power BI o Streamlit:** visualización de resultados.
-- **APIs y fuentes abiertas:** obtención de datos autorizados.
-
-### Estado del proyecto
-
-La Actividad 1 evalúa RecipePredict AI como propuesta candidata y prepara las primeras tablas Silver para SQL.
 ---
 
 **Evolve · Máster de Data Science e IA · 2026–2027**
