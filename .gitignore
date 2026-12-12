@@ -43,9 +43,8 @@ dist/
 *.egg-info/
 
 # Datos privados o sin permiso de distribucion
+# data/raw/ y data/silver/ se versionan para que el profesorado reproduzca el pipeline (ver data/README.md)
 data/private/
-data/raw/
-data/silver/
 
 # Bases de datos locales
 *.sqlite
@@ -60,4 +59,3 @@ models/checkpoints/
 # Cobertura de pruebas
 .coverage
 htmlcov/
-/data/silver/shorts_y_d7_silver.csv

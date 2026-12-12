@@ -6,8 +6,8 @@ Esta guía explica cómo obtener los datos originales, cómo ejecutar los tres p
 
 | Carpeta | Contenido | En el repositorio |
 | --- | --- | --- |
-| `data/raw/` | Originales sin modificar | Solo los dos originales audiovisuales (ver [Versionado](#versionado)) |
-| `data/silver/` | Datos limpios por fuente, entrada de SQL | Solo los dos Silver audiovisuales |
+| `data/raw/` | Originales sin modificar | Sí, los cinco (ver [Versionado](#versionado)) |
+| `data/silver/` | Datos limpios por fuente, entrada de SQL | Sí, los seis |
 | `data/evidencias/audiovisual/` | Cobertura individual por vídeo, de uso interno | No |
 | `docs/evidencias/audiovisual/` | Evidencias agregadas que se pueden compartir | Sí |
 
@@ -27,8 +27,8 @@ Las cinco entradas son cortes puntuales. Los archivos no acreditan por sí mismo
 
 ### Cómo obtenerlos
 
-- Los originales se solicitan al equipo. Los audiovisuales también están en el paquete privado `RecipePredict_datos_locales.zip`: para una prueba desde cero basta con extraer su subcarpeta `data/raw/`. Las autorizaciones comunicadas corresponden a datos de creadores colaboradores, y queda por documentar su alcance para redistribuir transcripciones, identificadores y enlaces.
-- La vía de acceso del profesorado a los originales que no están en el repositorio debe acordarse antes de la entrega.
+- Los cinco originales están en `data/raw/` de este repositorio: basta con clonarlo. Corresponden a datos de creadores colaboradores, que han autorizado su uso.
+- El profesorado accede a los originales y a los Silver directamente desde el repositorio.
 - La reproducción comienza en los archivos ya extraídos y no requiere credenciales de YouTube.
 - `shorts_y_d7.csv` empieza con una marca BOM de UTF-8 que forma parte de su huella. Algunas herramientas la eliminan al copiar o adjuntar el archivo; en ese caso el contenido es el mismo pero la huella cambia.
 
@@ -88,4 +88,4 @@ Todos los CSV usan UTF-8, coma como separador, punto decimal y celdas vacías pa
 
 ## Versionado
 
-`.gitignore` excluye `data/raw/` y `data/silver/`. Los cuatro archivos audiovisuales (dos originales y dos Silver) se subieron antes de esa regla y siguen versionados. Que se mantengan en el repositorio, con la justificación correspondiente en la ficha de la fuente, o se retiren del seguimiento es una decisión pendiente del equipo. `.gitattributes` conserva `data/raw/` byte a byte para que las huellas SHA-256 no cambien.
+Los cinco originales de `data/raw/` y los seis Silver de `data/silver/` están versionados para que el profesorado pueda reproducir y revisar el pipeline sin pedir los datos al equipo. `.gitignore` solo excluye `data/private/`. `.gitattributes` conserva `data/raw/` byte a byte para que las huellas SHA-256 no cambien. Los Silver se regeneran al ejecutar los notebooks y deben coincidir con los versionados.

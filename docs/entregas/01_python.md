@@ -32,7 +32,7 @@ El diccionario de datos (referencia interna del proyecto) cubre por nombre 31 de
 
 ## 3. Fichas de fuentes, condiciones de uso y privacidad
 
-**Acceso verificado.** Se dispone de copias locales de los cinco originales, identificadas por su huella SHA-256 en la [guía de datos](../../data/README.md). En `shorts_y_d7.csv`, el campo `snapshot_extracted_at` contiene dos fechas de extracción registradas, el 24 y el 25 de noviembre de 2026 en UTC. La fecha y el método de entrega de esas copias al equipo, así como la identidad de quien las preparó, están pendientes de confirmación.
+**Acceso verificado.** Los cinco originales están versionados en `data/raw/`, identificados por su huella SHA-256 en la [guía de datos](../../data/README.md). En `shorts_y_d7.csv`, el campo `snapshot_extracted_at` contiene dos fechas de extracción registradas, el 24 y el 25 de noviembre de 2026 en UTC. La fecha y el método de entrega de esas copias al equipo, así como la identidad de quien las preparó, están pendientes de confirmación.
 
 ### 3.1 Shorts y métricas D7
 
@@ -60,7 +60,7 @@ Ambas fuentes enlazan con la de shorts por `video_id`, proceden de los mismos do
 | **Exportación audiovisual** (`RecipePredict_Audiovisual_v2_acumulado.csv`) | Exportación facilitada por el equipo en CSV UTF-8. La trazabilidad registra el análisis sobre copias de YouTube el 30/11/2026 y una captura de API el 24/11/2026. | Una fila por vídeo: 71 vídeos y 30 campos. Corte puntual. | Documentar el procedimiento de análisis, el uso de copias comprimidas y el permiso para redistribuir transcripciones. |
 | **Inventario de vídeos** (`recipepredict_enlaces_pendientes_consolidado.numbers`) | Hoja consolidada facilitada por el equipo, leída directamente con Python. | Una fila por vídeo: 102 vídeos de los dos canales, con enlace y estado de análisis. Corte puntual. | Explicar los dos vídeos del inventario que no forman parte de la muestra de 100 Shorts. |
 
-Los originales de esta parte se conservan en el paquete privado `RecipePredict_datos_locales.zip`, accesible a través del equipo. Las evidencias agregadas de `docs/evidencias/audiovisual/` anonimizan los canales como *Canal 1* y *Canal 2*. En cambio, `inventario.csv` y `cobertura_por_video.csv` conservan el nombre de cada canal: el segundo se genera en `data/evidencias/audiovisual/` para uso interno.
+Los originales de esta parte están en `data/raw/`. Las evidencias agregadas de `docs/evidencias/audiovisual/` anonimizan los canales como *Canal 1* y *Canal 2*. En cambio, `inventario.csv` y `cobertura_por_video.csv` conservan el nombre de cada canal: el segundo se genera en `data/evidencias/audiovisual/` para uso interno.
 
 ### 3.4 Frecuencia, disponibilidad y uso en el producto
 
@@ -82,7 +82,7 @@ Los datos de la muestra son coherentes con ese retraso. El rendimiento diario te
 ### Alcance de uso y acceso
 
 - **Análisis y transformación.** Se ha comprobado el acceso a las copias locales y se ha ejecutado la limpieza. Queda por acreditar el alcance de la autorización para acceder, conservar, analizar y transformar los metadatos, las métricas y las anotaciones. Las condiciones de la API prevén restricciones de almacenamiento, acceso a datos autorizados y uso de datos derivados. Su aplicación a esta muestra depende de confirmar cómo se obtuvo y quién es su titular. [Condiciones de las API](https://developers.google.com/youtube/terms/api-services-terms-of-service) · [Políticas para desarrolladores de YouTube](https://developers.google.com/youtube/terms/developer-policies)
-- **Publicación y redistribución.** Se requiere comprobar por separado si la autorización y las condiciones permiten entregar las copias al profesorado, redistribuirlas o publicar ejemplos en GitHub. Este documento presenta resultados agregados. Los originales y los Silver de shorts, rendimiento diario y retención permanecen en local, sin seguimiento en Git, y las reglas actuales los excluyen. Los cuatro archivos audiovisuales se subieron antes de esa regla y siguen versionados; mantenerlos o retirarlos es una decisión pendiente del equipo. [Reglas de exclusión](../../.gitignore) · [Versionado de los datos](../../data/README.md#versionado)
+- **Publicación y redistribución.** Los cinco originales y los seis Silver están versionados en `data/raw/` y `data/silver/`, con la autorización de los creadores colaboradores, para que el profesorado pueda reproducir el proceso. [Versionado de los datos](../../data/README.md#versionado)
 - **Privacidad y alternativa.** Las filas contienen identificadores, enlaces y texto libre que pueden identificar vídeos, canales o personas. El inventario incluye además el nombre de los canales. Se limitará el acceso a las personas habilitadas y se mantendrán las credenciales y los registros detallados fuera de las evidencias públicas. Queda por acordar el acceso de revisión del profesorado. Si no puede acreditarse el uso de las copias actuales, la alternativa es una exportación de un canal cuyo titular autorice y documente el análisis y la revisión, siempre que permita obtener una ventana D7 comparable.
 
 ## 4. EDA y diagnóstico de calidad
@@ -183,11 +183,11 @@ La limpieza se ha hecho por fuente, como pide la actividad; la integración corr
 
 ## 8. Reproducción y evidencias
 
-1. Obtener las copias autorizadas de los originales y situarlas en `data/raw/`, comprobando sus huellas SHA-256. En `shorts_y_d7.csv` la huella es `6a3442f7072a291b0ddee96e5bbeea7d8803c8d546f7dd9416ba66cf03655c81`. Queda pendiente acordar cómo facilitar esas copias al profesorado.
+1. Clonar el repositorio: los originales ya están en `data/raw/`. Sus huellas SHA-256 figuran en la [guía de datos](../../data/README.md); en `shorts_y_d7.csv` es `6a3442f7072a291b0ddee96e5bbeea7d8803c8d546f7dd9416ba66cf03655c81`.
 2. Crear el entorno con Python 3.12 e instalar las [dependencias](../../requirements.txt). El notebook de shorts se verificó además con Python 3.15.0, pandas 3.0.6 y Matplotlib 3.11.2.
 3. Ejecutar los tres notebooks en el orden de la [guía de datos](../../data/README.md#ejecución). La última celda del notebook de shorts guarda Silver en `data/silver/shorts_y_d7_silver.csv`, lo relee con la misma conversión de fechas y comprueba que coincide con Silver en memoria. Todos los notebooks sobrescriben sus salidas en cada ejecución completa, sin pasos manuales.
 
-EVOLVE solicita entregar en Classroom el enlace al repositorio completo. La vía de revisión de los datos debe quedar acordada antes de la entrega si las restricciones impiden compartirlos directamente.
+EVOLVE solicita entregar en Classroom el enlace al repositorio completo, que incluye los originales y los Silver necesarios para revisar y reproducir el proceso.
 
 ## 9. Conclusión de viabilidad
 

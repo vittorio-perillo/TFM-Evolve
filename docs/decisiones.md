@@ -72,4 +72,4 @@ Este registro recoge los cambios relevantes del proyecto respecto a lo planteado
 - **Antes.** Las reglas comunes indican que el trabajo se conserva en un repositorio privado de GitHub.
 - **Decisión.** El repositorio se mantiene público.
 - **Motivo.** **A confirmar y documentar por el equipo.**
-- **Impacto.** Todo lo versionado es visible. Los originales y los Silver de shorts, rendimiento diario y retención quedan fuera de Git. Los cuatro archivos audiovisuales siguen versionados y su permanencia está pendiente de decisión. [Versionado de los datos](../data/README.md#versionado)
+- **Impacto.** Todo lo versionado es visible, incluidos los cinco originales de `data/raw/` y los seis Silver de `data/silver/`, que se publican para que el profesorado pueda reproducir el pipeline. [Versionado de los datos](../data/README.md#versionado)
