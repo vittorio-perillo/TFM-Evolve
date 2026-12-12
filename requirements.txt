@@ -1,0 +1,7 @@
+ipykernel==7.4.0
+ipython
+jupyter
+matplotlib==3.10.8
+numbers-parser==4.23.2
+numpy
+pandas==2.2.3

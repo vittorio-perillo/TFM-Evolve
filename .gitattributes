@@ -1,0 +1,6 @@
+# Conservar los bytes y las huellas SHA-256 de los originales
+/data/raw/RecipePredict_Audiovisual_v2_acumulado.csv -text
+/data/raw/recipepredict_enlaces_pendientes_consolidado.numbers -text
+/data/raw/rendimiento_diario.csv -text
+/data/raw/retencion_d7.csv -text
+/data/raw/shorts_y_d7.csv -text
